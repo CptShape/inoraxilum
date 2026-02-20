@@ -1,0 +1,8 @@
+2026/02/20-06:26:45.076 8540 Recovering log #9
+2026/02/20-06:26:45.085 8540 Delete type=0 #9
+2026/02/20-06:26:45.085 8540 Delete type=3 #8
+2026/02/20-08:25:21.080 133c Level-0 table #13: started
+2026/02/20-08:25:21.080 133c Level-0 table #13: 0 bytes OK
+2026/02/20-08:25:21.083 133c Delete type=0 #11
+2026/02/20-08:25:21.096 133c Manual compaction at level-0 from '!actors!125qFnXvT9z0iOic' @ 72057594037927935 : 1 .. '!actors.items.effects!xVmbM44RXyI2Eqq3.PCcIZTkaRF749Y4z.1QhUB3231btaCO0b' @ 0 : 0; will stop at (end)
+2026/02/20-08:25:21.096 133c Manual compaction at level-1 from '!actors!125qFnXvT9z0iOic' @ 72057594037927935 : 1 .. '!actors.items.effects!xVmbM44RXyI2Eqq3.PCcIZTkaRF749Y4z.1QhUB3231btaCO0b' @ 0 : 0; will stop at (end)

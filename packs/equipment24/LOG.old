@@ -1,0 +1,14 @@
+2026/02/20-06:26:45.476 4848 Recovering log #10
+2026/02/20-06:26:45.485 4848 Delete type=0 #10
+2026/02/20-06:26:45.485 4848 Delete type=3 #8
+2026/02/20-06:26:45.988 133c Compacting 1@1 + 1@2 files
+2026/02/20-06:26:46.000 133c Generated table #13@1: 1002 keys, 911432 bytes
+2026/02/20-06:26:46.000 133c Compacted 1@1 + 1@2 files => 911432 bytes
+2026/02/20-06:26:46.005 133c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/02/20-06:26:46.005 133c Delete type=2 #5
+2026/02/20-06:26:46.005 133c Delete type=2 #9
+2026/02/20-08:25:21.157 133c Level-0 table #15: started
+2026/02/20-08:25:21.158 133c Level-0 table #15: 0 bytes OK
+2026/02/20-08:25:21.162 133c Delete type=0 #12
+2026/02/20-08:25:21.179 133c Manual compaction at level-0 from '!folders!0qKr1rbesCSNE0MA' @ 72057594037927935 : 1 .. '!items.effects!phbagNet00000000.67ofG0FVqrrkAHKa' @ 0 : 0; will stop at (end)
+2026/02/20-08:25:21.188 133c Manual compaction at level-1 from '!folders!0qKr1rbesCSNE0MA' @ 72057594037927935 : 1 .. '!items.effects!phbagNet00000000.67ofG0FVqrrkAHKa' @ 0 : 0; will stop at (end)

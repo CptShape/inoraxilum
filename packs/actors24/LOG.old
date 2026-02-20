@@ -1,0 +1,8 @@
+2026/02/20-06:26:45.542 72ec Recovering log #10
+2026/02/20-06:26:45.548 72ec Delete type=0 #10
+2026/02/20-06:26:45.548 72ec Delete type=3 #8
+2026/02/20-08:25:21.162 133c Level-0 table #18: started
+2026/02/20-08:25:21.162 133c Level-0 table #18: 0 bytes OK
+2026/02/20-08:25:21.164 133c Delete type=0 #16
+2026/02/20-08:25:21.179 133c Manual compaction at level-0 from '!actors!AkraLv0100000000' @ 72057594037927935 : 1 .. '!folders!xmXOrBADA4LyJOGl' @ 0 : 0; will stop at (end)
+2026/02/20-08:25:21.188 133c Manual compaction at level-1 from '!actors!AkraLv0100000000' @ 72057594037927935 : 1 .. '!folders!xmXOrBADA4LyJOGl' @ 0 : 0; will stop at (end)
